@@ -1,0 +1,16 @@
+# Виртуальное окружение и настройки IDE
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Служебные файлы Python
+__pycache__/
+*.pyc
+
+# Файлы macOS
+.DS_Store
+
+# Результаты работы программ
+report.txt
+graph*.png
