@@ -38,6 +38,36 @@ COLUMN_TITLES = {
     "product_sub_category": "Подкатегория товара",
 }
 
+# Русские названия значений категориальных колонок (для подписей на графиках).
+VALUE_TITLES = {
+    # order_status - статус заказа
+    "Order Finished": "Выполнен",
+    "Order Returned": "Возвращён",
+    "Order Cancelled": "Отменён",
+    # product_category - категория товара
+    "Office Supplies": "Канцтовары",
+    "Technology": "Техника",
+    "Furniture": "Мебель",
+    # product_sub_category - подкатегория товара
+    "Paper": "Бумага",
+    "Binders & Binder Accessories": "Папки и скоросшиватели",
+    "Computer Peripherals": "Компьютерная периферия",
+    "Office Furnishings": "Офисный интерьер",
+    "Telephones & Communication": "Телефоны и связь",
+    "Appliances": "Бытовая техника",
+    "Pens & Art Supplies": "Ручки и принадлежности",
+    "Chairs & Chairmats": "Кресла и коврики",
+    "Storage & Organization": "Хранение и органайзеры",
+    "Labels": "Этикетки",
+    "Office Machines": "Оргтехника",
+    "Tables": "Столы",
+    "Envelopes": "Конверты",
+    "Bookcases": "Книжные шкафы",
+    "Rubber Bands": "Резинки",
+    "Scissors, Rulers & Trimmers": "Ножницы и линейки",
+    "Copiers & Fax": "Копиры и факсы",
+}
+
 
 def load_dataset(path=DATASET_PATH):
     """Загружает CSV-файл в DataFrame.
